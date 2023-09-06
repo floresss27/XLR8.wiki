@@ -7,7 +7,7 @@
 
 ## Montagens e modelos
 * [📊 Diagrama]()
-* [⚙️ Protótipos]()
+* [⚙️ Processo de negocios]()
 * [📚 Casos de uso]()
 * [📜 Dicionário de dados]()
 
