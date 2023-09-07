@@ -1,5 +1,5 @@
 ## Sobre nós
-* [🏠 Home](https://github.com/Gabryel25770/eng-soft-project/wiki/pagin-nova)
+* [🏠 Home](https://github.com/floresss27/XLR8/wiki)
 * [🙇 Equipe]()
 * [📚 Sobre]()
 
