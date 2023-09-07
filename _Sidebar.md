@@ -3,11 +3,9 @@
 * [🙇 Equipe]()
 * [📚 Sobre](https://github.com/floresss27/XLR8/wiki/Descri%C3%A7%C3%A3o)
 
-## Montagens e modelos
-* [📊 Diagrama]()
+## Atividades e processos de negócios
+* [📊 Atividades de negócio]()
 * [⚙️ Processo de negocios](https://github.com/floresss27/XLR8/wiki/Processos-de-neg%C3%B3cios)
-* [📚 Casos de uso]()
-* [📜 Dicionário de dados]()
 
 ## Especificações CSU
 * [👉 Especificação CSU001]()
