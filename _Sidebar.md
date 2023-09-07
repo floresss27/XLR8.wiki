@@ -1,7 +1,7 @@
 ## Sobre nós
 * [🏠 Home](https://github.com/floresss27/XLR8/wiki)
 * [🙇 Equipe]()
-* [📚 Sobre]()
+* [📚 Sobre](https://github.com/floresss27/XLR8/wiki/Descri%C3%A7%C3%A3o)
 
 ## Montagens e modelos
 * [📊 Diagrama]()
