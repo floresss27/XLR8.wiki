@@ -1,3 +1,4 @@
 
 ## Bem vindo ao XLR8
-![image](https://github.com/floresss27/XLR8/assets/92496429/ae2eac17-47a5-473b-81c0-d7e51d086d9b)
+
+![XLR8](https://github.com/floresss27/XLR8/assets/92496429/c20930a5-2ee5-4066-b8c4-40beff54f2eb)
