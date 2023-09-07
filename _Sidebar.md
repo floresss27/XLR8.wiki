@@ -7,7 +7,7 @@
 
 ## Montagens e modelos
 * [📊 Diagrama]()
-* [⚙️ Processo de negocios]()
+* [⚙️ Processo de negocios](https://github.com/floresss27/XLR8/wiki/Processos-de-neg%C3%B3cios)
 * [📚 Casos de uso]()
 * [📜 Dicionário de dados]()
 
