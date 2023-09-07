@@ -1,1 +1,1 @@
-a
+XLR8 o marketplace de entrega de periféricos mais rápido que você já viu!
