@@ -1,3 +1,1 @@
-![1](https://github.com/floresss27/XLR8/assets/92496429/65591e8a-b9ae-434e-bb29-557e657d14c8)
-![2](https://github.com/floresss27/XLR8/assets/92496429/b6ed713e-86eb-48ac-bb2a-72997952f392)
-![WhatsApp Image 2023-09-06 at 20 45 03](https://github.com/floresss27/XLR8/assets/92496429/1395701e-c0ac-452d-9c1b-2580ae1c8697)
+a
