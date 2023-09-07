@@ -4,7 +4,7 @@
 * [📚 Sobre](https://github.com/floresss27/XLR8/wiki/Descri%C3%A7%C3%A3o)
 
 ## Atividades e processos de negócios
-* [📊 Atividades de negócio]()
+* [📊 Atividades de negócio](https://github.com/floresss27/XLR8/wiki/Lista-de-atividades-de-neg%C3%B3cio)
 * [⚙️ Processo de negocios](https://github.com/floresss27/XLR8/wiki/Processos-de-neg%C3%B3cios)
 
 ## Especificações CSU
