@@ -26,3 +26,5 @@
 * Informa o lugar em que reside
 * Habilita que esta apto a realizar entregas
 * Aguarda uma notificação que possui uma entrega em aberto
+* Acumula valor em dinheiro por cada entrega realizada
+* Retira o valor acumulado e manda para sua conta bancaria
