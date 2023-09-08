@@ -8,7 +8,7 @@
 * [⚙️ Processo de negocios](https://github.com/floresss27/XLR8/wiki/Processos-de-neg%C3%B3cios)
 
 ## Protótipo
-* [🚀 Protótipos]()
+* [🚀 Protótipos](https://github.com/floresss27/XLR8/wiki/Prot%C3%B3tipos)
 
 ## Especificações CSU
 * [👉 Especificação CSU001]()
