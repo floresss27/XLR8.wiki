@@ -3,6 +3,11 @@
 
 ![1](https://github.com/floresss27/XLR8/assets/92496429/65591e8a-b9ae-434e-bb29-557e657d14c8)
 
+## Cadastro de entregador
+**O entregador tem que se cadastrar na plataforma para poder realizar entregas**
+
+![image](https://github.com/floresss27/XLR8/assets/92496429/096f67a9-c0be-4939-9520-6ca0f4b52a73)
+
 ## Processo de compra
 **Processo de compra de um pedido**
 
