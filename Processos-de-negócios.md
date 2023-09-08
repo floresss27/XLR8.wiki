@@ -18,3 +18,8 @@
 
 ![image](https://github.com/floresss27/XLR8/assets/92496429/37930870-465e-4166-9399-f0ba9d575b5d)
 
+## Processo de pagamento ao entregador
+**O entregador pode solicitar a qualquer momento a transferência do seu saldo de entregas para o seu banco pessoal**
+
+![image](https://github.com/floresss27/XLR8/assets/92496429/735b1570-b2fc-497d-9325-2d9c4d682743)
+
