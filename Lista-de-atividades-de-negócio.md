@@ -13,18 +13,18 @@
 * Avalia o pedido;
 
 ## XLR8
-* Aguarda o recebimento do pedido
-* Verifica qual o endereço de entrega solicitado pelo cliente
-* Notifica os entregadores mais próximos da área a retirarem o pedido
-* Aguarda algum entregador aceitar
-* Valida se o pedido foi entregue
-* Oferece garantia no produto
-* Oferece suporte ao cliente
+* Aguarda o recebimento do pedido;
+* Verifica qual o endereço de entrega solicitado pelo cliente;
+* Notifica os entregadores mais próximos da área a retirarem o pedido;
+* Aguarda algum entregador aceitar;
+* Valida se o pedido foi entregue;
+* Oferece garantia no produto;
+* Oferece suporte ao cliente;
 
 ## Entregador
-* Realiza cadastro na plataforma
-* Informa o lugar em que reside
-* Habilita que esta apto a realizar entregas
-* Aguarda uma notificação que possui uma entrega em aberto
-* Acumula valor em dinheiro por cada entrega realizada
-* Retira o valor acumulado e manda para sua conta bancaria
+* Realiza cadastro na plataforma;
+* Informa o lugar em que reside;
+* Habilita que esta apto a realizar entregas;
+* Aguarda uma notificação que possui uma entrega em aberto;
+* Acumula valor em dinheiro por cada entrega realizada;
+* Retira o valor acumulado e manda para sua conta bancaria;
