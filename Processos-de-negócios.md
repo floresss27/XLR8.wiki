@@ -21,5 +21,5 @@
 ## Processo de pagamento ao entregador
 **O entregador pode solicitar a qualquer momento a transferência do seu saldo de entregas para o seu banco pessoal**
 
-![image](https://github.com/floresss27/XLR8/assets/92496429/735b1570-b2fc-497d-9325-2d9c4d682743)
+![image](https://github.com/floresss27/XLR8/assets/92496429/60df4bf9-d5c2-4e9f-9f72-413dccc60a9f)
 
