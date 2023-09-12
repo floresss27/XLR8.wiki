@@ -14,7 +14,7 @@
 ![image](https://github.com/floresss27/XLR8/assets/92496429/e9049ef2-d331-4334-88ae-0c11abe3cd9e)
 
 ## Processo de entrega de pedido
-**O entregador recebe uma notificação para realizar a entrega do pedido e caso aceite, o usuário vai receber as atualizações do pedido
+**O entregador recebe uma notificação para realizar a entrega do pedido e caso aceite, o usuário vai receber as atualizações do pedido**
 
 ![image](https://github.com/floresss27/XLR8/assets/92496429/3e86dfa7-ff83-4247-8888-49d490b459b4)
 
