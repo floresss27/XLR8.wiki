@@ -1,6 +1,6 @@
 ## Sobre nós
 * [🏠 Home](https://github.com/floresss27/XLR8/wiki)
-* [🙇 Equipe]()
+* [🙇 Equipe](https://github.com/floresss27/XLR8/wiki/Equipe)
 * [📚 Sobre](https://github.com/floresss27/XLR8/wiki/Descri%C3%A7%C3%A3o)
 
 ## Atividades e processos de negócios
