@@ -6,22 +6,26 @@
 ## Cadastro de entregador
 **O entregador tem que se cadastrar na plataforma para poder realizar entregas**
 
-![image](https://github.com/floresss27/XLR8/assets/92496429/096f67a9-c0be-4939-9520-6ca0f4b52a73)
+![image](https://github.com/floresss27/XLR8/assets/92496429/acc91487-64bf-4f03-b3d7-cd8b006e458f)
 
 ## Processo de compra
 **Processo de compra de um pedido**
 
-![image](https://github.com/floresss27/XLR8/assets/92496429/e9049ef2-d331-4334-88ae-0c11abe3cd9e)
+![image](https://github.com/floresss27/XLR8/assets/92496429/ce6c62b5-b2cd-4baa-b16d-338303946534)
+
+## Forma de pagamento
+
+![image](https://github.com/floresss27/XLR8/assets/92496429/7f74d723-b13a-4cb2-87cc-e3f5ebb34846)
 
 ## Processo de entrega de pedido
 **O entregador recebe uma notificação para realizar a entrega do pedido e caso aceite, o usuário vai receber as atualizações do pedido**
 
-![image](https://github.com/floresss27/XLR8/assets/92496429/3e86dfa7-ff83-4247-8888-49d490b459b4)
+![image](https://github.com/floresss27/XLR8/assets/92496429/5da4492a-43b9-4e1e-9922-ee1a0b4a5a17)
 
 ## Processo de avaliação de pedido
 **O usuário pode fazer uma avaliação de um pedido que foi realizado e concluído**
 
-![image](https://github.com/floresss27/XLR8/assets/92496429/37930870-465e-4166-9399-f0ba9d575b5d)
+![image](https://github.com/floresss27/XLR8/assets/92496429/e8485e0e-cb48-43cc-8685-82f5f8d6cc3a)
 
 ## Processo de pagamento ao entregador
 **O entregador pode solicitar a qualquer momento a transferência do seu saldo de entregas para o seu banco pessoal**
