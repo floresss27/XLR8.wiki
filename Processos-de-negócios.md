@@ -11,7 +11,7 @@
 ## Processo de compra
 **Processo de compra de um pedido**
 
-![image](https://github.com/floresss27/XLR8/assets/92496429/ce6c62b5-b2cd-4baa-b16d-338303946534)
+![image](https://github.com/floresss27/XLR8/assets/92496429/ac5e4cdd-85f5-4796-a2da-40ad37445302)
 
 ## Forma de pagamento
 
