@@ -6,6 +6,7 @@
 ## Atividades e processos de negócios
 * [📊 Atividades de negócio](https://github.com/floresss27/XLR8/wiki/Lista-de-atividades-de-neg%C3%B3cio)
 * [⚙️ Processo de negocios](https://github.com/floresss27/XLR8/wiki/Processos-de-neg%C3%B3cios)
+* [👾 Diagrama de caso de uso](https://github.com/floresss27/XLR8/wiki/Processos-de-neg%C3%B3cios)
 
 ## Protótipo
 * [🚀 Protótipos](https://github.com/floresss27/XLR8/wiki/Prot%C3%B3tipos)
