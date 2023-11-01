@@ -12,7 +12,7 @@
 * [🚀 Protótipos](https://github.com/floresss27/XLR8/wiki/Prot%C3%B3tipos)
 
 ## Especificações CSU
-* [👉 Especificação UC001]()
+* [👉 Especificação UC001](https://github.com/floresss27/XLR8/wiki/UC%E2%80%9001)
 * [👉 Especificação UC002]()
 * [👉 Especificação UC003]()
 * [👉 Especificação UC004]()
