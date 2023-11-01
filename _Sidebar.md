@@ -15,11 +15,10 @@
 * [👉 Especificação UC001](https://github.com/floresss27/XLR8/wiki/UC%E2%80%9001)
 * [👉 Especificação UC002](https://github.com/floresss27/XLR8/wiki/UC%E2%80%9002)
 * [👉 Especificação UC003](https://github.com/floresss27/XLR8/wiki/UC%E2%80%9003)
-* [👉 Especificação UC004](https://github.com/floresss27/XLR8/wiki/UC%E2%80%9003)
+* [👉 Especificação UC004](https://github.com/floresss27/XLR8/wiki/UC%E2%80%9004)
 * [👉 Especificação UC005](https://github.com/floresss27/XLR8/wiki/UC%E2%80%9005)
-* [👉 Especificação UC006](https://github.com/floresss27/XLR8/wiki/UC%E2%80%9003)
 * [👉 Especificação UC007](https://github.com/floresss27/XLR8/wiki/UC%E2%80%9007)
-
+* [👉 Especificação UC009](https://github.com/floresss27/XLR8/wiki/UC%E2%80%9003)
 ## Diagrama de Domínio
 
 * [📈Diagrama de Domínio]()
