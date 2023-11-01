@@ -12,10 +12,10 @@
 * [🚀 Protótipos](https://github.com/floresss27/XLR8/wiki/Prot%C3%B3tipos)
 
 ## Especificações CSU
-* [👉 Especificação CSU001]()
-* [👉 Especificação CSU002]()
-* [👉 Especificação CSU003]()
-* [👉 Especificação CSU004]()
+* [👉 Especificação UC001]()
+* [👉 Especificação UC002]()
+* [👉 Especificação UC003]()
+* [👉 Especificação UC004]()
 
 ## Diagrama de Domínio
 
