@@ -22,7 +22,3 @@
 ## Diagrama de Domínio
 
 * [📈Diagrama de Domínio]()
-* [👉Continuação do CSU - ]()
-* [👉Continuação do CSU - ]()
-* [👉Continuação do CSU - ]()
-* [👉Continuação do CSU - ]()
