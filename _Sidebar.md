@@ -21,4 +21,4 @@
 * [👉 Especificação UC009](https://github.com/floresss27/XLR8/wiki/UC%E2%80%9009)
 ## Diagrama de Domínio
 
-* [📈Diagrama de Domínio]()
+* [📈Diagrama de Domínio](https://github.com/floresss27/XLR8/wiki/Diagrama-de-dom%C3%ADnio)
