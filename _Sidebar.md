@@ -24,4 +24,4 @@
 * [📈Diagrama de Domínio](https://github.com/floresss27/XLR8/wiki/Diagrama-de-dom%C3%ADnio)
 
 ## Modelo de Projeto de Arquitetura
-* [👔Modelo de Projeto de Arquitetura](https://github.com/floresss27/XLR8/wiki/Diagrama-de-dom%C3%ADnio)
+* [👔Modelo de Projeto de Arquitetura](https://github.com/floresss27/XLR8/wiki/Modelo-de-Projeto-de-Arquitetura)
